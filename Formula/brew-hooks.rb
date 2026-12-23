@@ -7,16 +7,16 @@ class BrewHooks < Formula
   on_macos do
     on_arm do
       url "https://github.com/tobiashochguertel/brew-hooks/releases/download/v0.0.1/brew-hooks-darwin-arm64"
-      sha256 "0f163cfb63805ae189a94f20ad8bd6e5f537a695e4396ceb34bd3992e79c79b3"
+      sha256 "81a746715dda195315153b076d29b0a19a07869f022c3ce034da0c2428a8312f"
     end
     on_intel do
       url "https://github.com/tobiashochguertel/brew-hooks/releases/download/v0.0.1/brew-hooks-darwin-x64"
-      sha256 "00f01cd6490a2f1aa8ff7b5576237be34884210cfe0760f591c3301f30ec2a28"
+      sha256 "a9a9929be5efa91781906157a6367210dc62a13597cf2d670852be259d8798a5"
     end
   end
   on_linux do
     url "https://github.com/tobiashochguertel/brew-hooks/releases/download/v0.0.1/brew-hooks-linux-x64"
-    sha256 "33330e801061fc18a7ec6ab07ab6bcc57a0c6f5ed5e356299f51a6da0a4dbd86"
+    sha256 "b21972552d305f7508034d1b1090feccfcd86bec8b520e5729dc70303cd378c5"
   end
 
   def install
